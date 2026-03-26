@@ -1,0 +1,54 @@
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background */
+body {
+    height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+}
+
+/* Main card */
+.container {
+    background: white;
+    padding: 40px 50px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    max-width: 500px;
+}
+
+/* Title */
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+/* Text */
+p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+/* Code styling */
+code {
+    background: #f4f4f4;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-weight: bold;
+    color: #764ba2;
+}
+
+/* Small hover effect */
+.container:hover {
+    transform: translateY(-5px);
+    transition: 0.3s ease;
+}
